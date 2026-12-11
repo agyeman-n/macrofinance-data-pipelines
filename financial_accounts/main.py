@@ -9,7 +9,7 @@ CONFIG = {
     'l210': {
         'liabilities_desc': 'federal government; treasury securities; liability',
         'assets_desc': 'all sectors; treasury securities; asset',
-        'discrepancy_desc': 'discrepancy (market value)',
+        'discrepancy_desc': 'instrument discrepancies',
         'end_of_assets_marker': 'nonmarketable',
     },
     'l211': {
